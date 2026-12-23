@@ -2,7 +2,7 @@
   <a href="https://www.maxwellnixon.com"><img src="assets/header.svg" alt="Maxwell Nixon: systems, operating systems, games, web, local AI" width="100%"></a>
 </p>
 
-I'm Maxwell. By day I'm a technician at [PCS](https://helpmepcs.com) in New Jersey, keeping law firms and courtrooms running, and I run IT for my family's tree service business on the side.
+I'm Maxwell. By day I'm an MSP field engineer at [PCS](https://helpmepcs.com), looking after servers, networks and computers for businesses across New Jersey, Pennsylvania and Delaware. I also run all the IT for my family's tree service business.
 
 The rest of the time I build things, mostly to find out whether they can be built: game-engine experiments in C++, small Windows apps in C#, an Arch-based gaming distro, web platforms, and local AI. I like projects that cross boundaries, from rendering one GTA world inside another to making a useful desktop tool fit in a single small executable.
 
