@@ -13,7 +13,7 @@ export const PROFILE = {
     "> a Linux distro that builds and boots from one command",
     "> a whole game launcher in 90 KB",
     "> local AI on one GPU, nothing leaves the house",
-    "> IT for law firms and courtrooms, 9 to 5",
+    "> servers, networks and IT for businesses, 9 to 5",
   ],
   site: "maxwellnixon.com",
 };
